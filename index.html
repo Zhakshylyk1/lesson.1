@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Homework</title>
+</head>
+<body>
+
+<h1>Открой консоль (F12)</h1>
+
+<script>
+  // 1. Переменные разных типов данных
+  let name = "Али";          // строка
+  let age = 20;              // число
+  let isStudent = true;      // логическое значение
+  let myNull = null;         // null
+  let myUndefined;           // undefined
+
+  // 2. Вывод переменных в консоль
+  console.log(name);
+  console.log(age);
+  console.log(isStudent);
+  console.log(myNull);
+  console.log(myUndefined);
+
+  // 3. Типы данных
+  console.log(typeof name);
+  console.log(typeof age);
+  console.log(typeof isStudent);
+  console.log(typeof myNull);
+  console.log(typeof myUndefined);
+
+  // 4. Объект person
+  let person = {
+    name: "Али",
+    age: 20,
+    isStudent: true
+  };
+
+  console.log("Меня зовут " + person.name + ", мне " + person.age + " лет.");
+
+  // 5. Массив из 5 любимых фильмов
+  let movies = [
+    "Побег из Шоушенка",
+    "Бойцовский клуб",
+    "Крёстный отец",
+    "Зелёная миля",
+    "Интерстеллар"
+  ];
+
+  console.log(movies);
+</script>
+
+</body>
+</html>
